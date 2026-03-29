@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Playpen+Sans+Deva:wght@100..800&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  --background: #fce7f3;
+  --foreground: #4a5565;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Playpen Sans Deva", cursive;
+  user-select: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* Swiper Styles */
+.premium-photo-swiper .swiper-button-next,
+.premium-photo-swiper .swiper-button-prev {
+  color: rgba(255, 255, 255, 0.95) !important;
+  background: linear-gradient(45deg, rgba(236, 72, 153, 0.6), rgba(139, 92, 246, 0.6)) !important;
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: 50% !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2) !important;
+  transition: all 0.3s ease !important;
+  backdrop-filter: blur(15px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.5) !important;
+}
+
+.premium-photo-swiper .swiper-button-next:hover,
+.premium-photo-swiper .swiper-button-prev:hover {
+  transform: scale(1.1) !important;
+  box-shadow: 0 15px 35px rgba(236, 72, 153, 0.4) !important;
+  background: linear-gradient(45deg, rgba(236, 72, 153, 0.75), rgba(139, 92, 246, 0.75)) !important;
+}
+
+.swiper-navigation-icon{
+  color: rgba(255,255,255,0.8);
+  height: 20px !important;
+}
+
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(200, 180, 255, 0.15);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 140, 180, 0.7);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 120, 170, 0.9);
+}
